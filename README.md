@@ -1,6 +1,6 @@
-# Ashik Services: AI Automation and Website Security for Small Businesses in India
+# Ashik Services AI Automation and Website Security for Small Businesses in India
 
-**AI automation, WhatsApp & Instagram enquiry automation, and website security checkup for small businesses in India and Kerala — delivered remotely.**
+**AI automation, WhatsApp and Instagram enquiry automation, and website security checkup for small businesses in India and Kerala. Delivered remotely.**
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/muhammed-ashik-b90ba0215)
 [![Instagram](https://img.shields.io/badge/Instagram-%40byyyy.ash-E4405F?style=for-the-badge&logo=instagram&logoColor=white)](https://instagram.com/byyyy.ash)
@@ -11,41 +11,45 @@
 
 ## Services and Charges
 
-| Service | Charge |
-| --- | --- |
-| **Weekend security and enquiry check** — 48 hours, only 2 slots | **Rs 1,999** |
-| **Website security checkup** | **from Rs 4,999** |
-| **WhatsApp & Instagram enquiry automation** | **from Rs 6,999** |
-| **AI automation** | **from Rs 7,999** |
+**Weekend security and enquiry check. 48 hours. Only 2 slots. Rs 1,999**
 
-All services are **remote**, for small businesses across **India**, including **Kerala**.
+**Website security checkup. From Rs 4,999**
+
+**WhatsApp and Instagram enquiry automation. From Rs 6,999**
+
+**AI automation. From Rs 7,999**
+
+All services are remote, for small businesses across India, including Kerala.
 
 ## What I Help With
 
 ### AI Automation for Small Businesses
-Practical AI automation that saves time on repetitive business work — enquiry handling, follow-ups, and everyday workflows for small businesses in India.
 
-### WhatsApp & Instagram Enquiry Automation
+Practical AI automation that saves time on repetitive business work. Enquiry handling, follow ups, and everyday workflows for small businesses in India.
+
+### WhatsApp and Instagram Enquiry Automation
+
 WhatsApp automation and Instagram enquiry automation so customer enquiries are captured, organised, and answered faster, without missing leads.
 
 ### Website Security Checkup
-A website security checkup / cybersecurity review for small-business websites: checking for common security risks and giving clear, prioritised next steps to fix them.
 
-### Weekend Security and Enquiry Check — Rs 1,999
-A focused 48-hour weekend check of your website security and enquiry setup. **Only 2 slots.**
+A website security checkup and cybersecurity review for small business websites. Checking for common security risks and giving clear, prioritised next steps to fix them.
+
+### Weekend Security and Enquiry Check Rs 1,999
+
+A focused 48 hour weekend check of your website security and enquiry setup. Only 2 slots.
 
 ## Who This Is For
-Small businesses in Kerala and across India that want AI automation, WhatsApp/Instagram enquiry automation, or a website security checkup — without hiring a full-time team. Everything is delivered remotely.
 
-## Connect / Enquire
+Small businesses in Kerala and across India that want AI automation, WhatsApp and Instagram enquiry automation, or a website security checkup, without hiring a full time team. Everything is delivered remotely.
 
-- **LinkedIn:** https://www.linkedin.com/in/muhammed-ashik-b90ba0215
-- **Instagram:** https://instagram.com/byyyy.ash
-- **X:** https://x.com/byyyyash
-- **YouTube:** https://youtube.com/@byyyash
-- **Fiverr:** https://www.fiverr.com/mhdashik815
-- **GitHub:** https://github.com/mhdashikofficial
+## Connect and Enquire
 
----
+1. [LinkedIn](https://www.linkedin.com/in/muhammed-ashik-b90ba0215)
+2. [Instagram](https://instagram.com/byyyy.ash)
+3. [X](https://x.com/byyyyash)
+4. [YouTube](https://youtube.com/@byyyash)
+5. [Fiverr](https://www.fiverr.com/mhdashik815)
+6. [GitHub](https://github.com/mhdashikofficial)
 
-*Ashik Services — AI automation, WhatsApp automation, Instagram enquiry automation, website security, and cybersecurity for small businesses in India and Kerala. Remote delivery.*
+*Ashik Services. AI automation, WhatsApp automation, Instagram enquiry automation, website security, and cybersecurity for small businesses in India and Kerala. Remote delivery.*
