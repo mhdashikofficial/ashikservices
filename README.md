@@ -39,6 +39,13 @@ A website security checkup and cybersecurity review for small business websites.
 
 A focused 48 hour weekend check of your website security and enquiry setup. Only 2 slots.
 
+
+## Explore Each Service
+
+1. [EnquiryCare WhatsApp and Instagram Enquiry Automation from Rs 6,999](https://github.com/mhdashikofficial/enquirycare)
+2. [WebsiteSecurityCheck Website Security Checkup from Rs 4,999](https://github.com/mhdashikofficial/websitesecuritycheck)
+3. [AIAutomationHelp AI Automation from Rs 7,999](https://github.com/mhdashikofficial/aiautomationhelp)
+
 ## Who This Is For
 
 Small businesses in Kerala and across India that want AI automation, WhatsApp and Instagram enquiry automation, or a website security checkup, without hiring a full time team. Everything is delivered remotely.
